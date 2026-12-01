@@ -7,6 +7,8 @@ cask "heylisten" do
   desc "Local-only meeting transcription and summaries for Norwegian meetings"
   homepage "https://github.com/nikolaia/heylisten"
 
+  conflicts_with cask: "heylisten@nightly"
+
   depends_on arch: :arm64
   depends_on macos: :sonoma
 
