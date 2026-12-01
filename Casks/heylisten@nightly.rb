@@ -1,8 +1,8 @@
 cask "heylisten@nightly" do
   # Version is nightly-<shortsha>; the tap's update workflow bumps it when Nightly moves,
   # so plain `brew upgrade --cask heylisten@nightly` works (no --greedy).
-  version "nightly-pending"
-  sha256 "0000000000000000000000000000000000000000000000000000000000000000"
+  version "nightly-973e6a7"
+  sha256 "18abc3bb50812569fa976e336549d1f765ba6502672326c82cc31163e9ccec20"
 
   url "https://github.com/nikolaia/heylisten/releases/download/nightly/heyListen-macos-arm64.zip"
   name "heyListen"
